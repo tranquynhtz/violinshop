@@ -1,0 +1,87 @@
+/* header.module.css */
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.8rem 5%;
+  background: #8b3a3a; /* Màu đỏ rượu đặc trưng của Mini */
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px; /* Khoảng cách giữa icon và chữ */
+  cursor: pointer;
+}
+
+.logoImg {
+  background: white; /* Tạo nền trắng cho logo nếu logo là dạng icon trong suốt */
+  padding: 5px;
+  border-radius: 50%;
+  object-fit: contain;
+}
+
+.shopName {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #ffd700; /* Màu vàng Gold để nổi bật trên nền đỏ */
+  letter-spacing: 1px;
+  white-space: nowrap; /* Tránh việc tên shop bị nhảy dòng */
+}
+
+.nav ul {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+  margin: 0;
+  padding: 0;
+}
+
+.nav li {
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.nav li:hover, .active {
+  color: #ffd700 !important; /* Khi hover hoặc active sẽ hiện màu vàng */
+}
+
+.headerIcons {
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.icon {
+  font-size: 1.3rem;
+  cursor: pointer;
+  position: relative;
+  transition: 0.3s;
+}
+
+.icon:hover {
+  transform: scale(1.1);
+}
+
+.cartBadge {
+  position: absolute;
+  top: -8px;
+  right: -10px;
+  background: #ffd700;
+  color: #8b3a3a;
+  font-size: 0.7rem;
+  font-weight: bold;
+  padding: 2px 6px;
+  border-radius: 50%;
+  border: 1px solid #8b3a3a;
+}

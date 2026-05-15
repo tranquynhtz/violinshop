@@ -1,0 +1,85 @@
+.verticalStack {
+  display: flex;
+  flex-direction: column; /* Xếp chồng theo chiều dọc */
+  gap: 20px;
+  width: 100%;
+}
+
+/* Ảnh chính to ở trên */
+.mainImageContainer {
+  width: 100%;
+  height: 400px;
+  border: 1px solid #eee;
+  border-radius: 12px;
+  position: relative;
+  overflow: hidden;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.bigImg {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.label {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: #8b3a3a;
+  color: white;
+  padding: 4px 10px;
+  font-size: 11px;
+  border-radius: 4px;
+  z-index: 10;
+}
+
+/* Slider nằm ngang ở dưới */
+.bottomSlider {
+  width: 100%;
+  padding: 0 20px; /* Chừa chỗ cho mũi tên 2 bên */
+}
+
+.thumbItem {
+  padding: 0 5px; /* Khoảng cách giữa các ảnh nhỏ */
+  outline: none;
+}
+
+.thumbBox {
+  width: 100%;
+  height: 100px; /* Độ cao của ảnh nhỏ */
+  border: 1px solid #eee;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.thumbBox:hover {
+  border-color: #8b3a3a;
+}
+
+.thumbBox img {
+  max-width: 90%;
+  max-height: 90%;
+  object-fit: contain;
+}
+
+.hintText {
+  text-align: center;
+  font-size: 12px;
+  color: #8b3a3a;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+/* Chỉnh mũi tên slider cho đẹp */
+:global(.slick-prev:before), :global(.slick-next:before) {
+  color: #8b3a3a !important;
+}

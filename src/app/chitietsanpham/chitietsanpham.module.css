@@ -1,0 +1,201 @@
+.container {
+  background-color: #ffffff;
+  min-height: 100vh;
+}
+
+.mainContent {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 10px 15px;
+}
+
+/* Breadcrumb sát lề trái */
+.breadcrumb {
+  font-size: 13px;
+  color: #666;
+  margin-bottom: 15px;
+  border-bottom: 1px solid #f0f0f0;
+  padding-bottom: 10px;
+}
+
+.activeBreadcrumb {
+  color: #333;
+}
+
+/* PHẦN TRÊN: CHIA 2 CỘT */
+.productTopSection {
+  display: flex;
+  gap: 40px; /* Khoảng cách giữa ảnh và thông tin */
+  margin-bottom: 40px;
+  align-items: flex-start;
+}
+
+.leftColumn {
+  flex: 1; /* Cột chứa ảnh */
+  max-width: 500px;
+}
+
+.rightColumn {
+  flex: 1.2; /* Cột chứa giá và các khối chính sách */
+}
+
+/* Thông tin sản phẩm bên phải */
+.productName {
+  font-size: 22px;
+  color: #d93939; /* Màu đỏ thương hiệu */
+  margin-bottom: 10px;
+}
+
+.priceContainer {
+  margin: 15px 0;
+  font-size: 16px;
+}
+
+.oldPrice {
+  text-decoration: line-through;
+  color: #777;
+  margin-right: 15px;
+  font-size: 18px;
+}
+
+.currentPrice {
+  color: #d93939;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+/* Banner Free ship */
+.freeShipBanner {
+  border: 1px solid #ffccc7;
+  background: #fff1f0;
+  color: #ff4d4f;
+  padding: 8px 12px;
+  font-size: 14px;
+  margin-bottom: 20px;
+  display: inline-block;
+}
+
+/* Khối chính sách (Policy Blocks) */
+.policyBlock {
+  border: 1px solid #e8e8e8;
+  margin-bottom: -1px; /* Đè viền lên nhau giống ảnh */
+}
+
+.blockTitle {
+  background: #f5f5f5;
+  padding: 10px 15px;
+  font-size: 16px;
+  font-weight: bold;
+  border-bottom: 1px solid #e8e8e8;
+}
+
+.blockTitleRed { color: #d93939; }
+.blockTitleTeal { color: #13c2c2; }
+.blockTitleBlue { color: #1890ff; }
+
+.policyList {
+  padding: 15px 15px 15px 35px;
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* PHẦN DƯỚI: THÔNG TIN CHI TIẾT DÃN FULL WIDTH */
+.descriptionSection {
+  border-top: 2px solid #d93939;
+  padding-top: 20px;
+  clear: both;
+}
+
+.descriptionTitle {
+  font-size: 20px;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.specTable {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.specTable td {
+  border: 1px solid #f0f0f0;
+  padding: 12px;
+}
+
+.specTable tr td:first-child {
+  background: #fafafa;
+  width: 250px;
+  font-weight: bold;
+}
+
+/* --- Cụm nút mua hàng --- */
+.actionButtons {
+  display: flex;
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.buyNowBtn {
+  flex: 2;
+  background-color: #8b3a3a;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.buyNowBtn strong { font-size: 18px; }
+.buyNowBtn span { font-size: 11px; opacity: 0.8; }
+
+.addToCartBtn {
+  flex: 1;
+  background-color: #ffcc00;
+  color: #333;
+  border: none;
+  padding: 10px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.cartIcon { font-size: 20px; }
+
+.leftColumn {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.bottomSlider {
+  width: 100%;
+  margin-top: 10px;
+}
+
+.sketchfabWrapper {
+  width: 100%;
+  height: 450px; /* Độ cao bằng với cột thông tin bên phải cho cân đối */
+  border: 1px solid #eee;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #000; 
+}
+
+.sketchfabIframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.thumbSection {
+  margin-top: 15px;
+}
